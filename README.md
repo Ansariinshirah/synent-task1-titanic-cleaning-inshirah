@@ -7,6 +7,13 @@
 
 Raw data is rarely ready for analysis. The Titanic passenger dataset contains missing values, inconsistent column names, and columns stored in unsuitable data types. The goal of this task is to clean and preprocess the dataset so that it is ready for exploratory analysis and modeling.
 
+## Key Insights
+
+- Several columns needed cleaning: `Age` and `Embarked` had missing values, and `Cabin` was missing for most passengers, so it was dropped.
+- Filling `Age` with the median kept the age distribution reasonable without removing passengers.
+- After cleaning, the dataset has no missing values, consistent column names and suitable data types.
+- The survival chart shows that female passengers had a much higher survival rate than male passengers.
+
 ## Dataset
 
 - **Name:** Titanic Dataset
@@ -37,6 +44,14 @@ Raw data is rarely ready for analysis. The Titanic passenger dataset contains mi
 - The cleaned dataset is ready for analysis and modeling.
 
 ![Survival rate by sex](outputs/survival_by_sex.png)
+
+## Screenshots
+
+- Load and inspect
+- Missing Value
+- duplicates
+- rename columns and convert types
+- save the clean file and chart
 
 ## How to Run
 
